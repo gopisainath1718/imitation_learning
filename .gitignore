@@ -1,2 +1,3 @@
-results/bc/demo_data/*
-demos.hdf5
+results/demo_data
+results/bc/models
+results/dagger/models
